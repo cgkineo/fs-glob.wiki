@@ -1,4 +1,4 @@
-This abstract class is the foundation of the Stack, Stats and Watches classes. It allows for the asynchronous forward and backward iteration of arrays.
+This class is the foundation of the Stats and Watches classes, it is also used in the Globs class. It allows for the asynchronous forward and backward iteration of arrays.
 ```
 ASyncIterator[] {
 
