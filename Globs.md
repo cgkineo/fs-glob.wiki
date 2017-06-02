@@ -13,14 +13,12 @@ Globs[] {
 
   MATCH:match(location)
 
+  Promise:walk([options], [callback])
   Promise:stats([options])
-
   Promise:copy([options])
   Promise:copy(to, [options])
-
   Promise:collate([options])
   Promise:collate(on, to, [options])
-
   Promise:delete([options])
 
   Watch:watch(callback, [options])
@@ -51,6 +49,13 @@ Globs[] {
             globs,
             location("./"),
             pwd(process.cwd)
+        })
+
+  Promise:walk({
+            cancel(false),
+            files(true),
+            dirs(true),
+            includeParentDirs(false)
         })
 
   Promise:stats({
@@ -104,6 +109,10 @@ Globs[] {
 ### Promises
 ```
 Globs[] {
+
+  Promise:walk().then(function(Stats:walked) {
+
+        })
 
   Promise:stats().then(function(Stats:stats) {
 
