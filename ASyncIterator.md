@@ -10,13 +10,13 @@ ASyncIterator[] {
 ```
 ASyncIterator[] {
 
-  each(callback, {
-          sync(false)
-       })
+each(callback, {
+    sync(false)
+  })
 
   reverseEach(callback, {
-          sync(false)
-       })
+    sync(false)
+  })
 
 }
 ```
@@ -25,20 +25,20 @@ ASyncIterator[] {
 ASyncIterator[] {
 
   each(function (item, next) {
-          
-           next({
-               remove(false) // set to true to remove item from list
-           });
-       
-       })
+    
+     next({
+         remove(false) // set to true to remove item from list
+     });
+
+  })
 
   reverseEach(function (item, next) {
-          
-           next({
-               remove(false) // set to true to remove item from list
-           });
-       
-       })
+    
+     next({
+         remove(false) // set to true to remove item from list
+     });
+
+  })
 
 
 }
