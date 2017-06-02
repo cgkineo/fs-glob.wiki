@@ -1,12 +1,12 @@
 ```
-  globs = [ "**", ".*", "*/*.json" ];
-  globs = "**";
+  globs = [ "**", ".*", "*/*.json" ]
+  globs = "**"
 
-  location = "./";
-  pwd = "/home/user/project/";
+  location = "./"
+  pwd = "/home/user/project/"
 
-  to = "./";
-  on = "/collateOnFragment/";
+  to = "./"
+  on = "/collateOnFragment/"
 
 ```
 ```
@@ -14,6 +14,9 @@ Globs[] {
 
   constructor( options )
   constructor( globs, [location], [pwd] )
+
+  Stat:stat
+  location
 
   add(globs)
   remove(globs)
@@ -29,7 +32,7 @@ Globs[] {
   Promise:collate([options])
   Promise:collate(on, to, [options])
 
-  Promise:delete([options]);
+  Promise:delete([options])
 
   Watch:watch(callback, [options])
 
@@ -63,6 +66,8 @@ Globs[] {
             force(false),
             files(true), 
             dirs(true),
+            sync(false),
+            syncCopy(false),
             includeParentDirs(true)
         })
 
@@ -75,6 +80,8 @@ Globs[] {
             force(false),
             files(true), 
             dirs(true),
+            sync(false),
+            syncCopy(false),
             includeParentDirs(true)
         })
 
@@ -89,6 +96,32 @@ Globs[] {
             dirs(true),
             includeParentDirs(false),
             interval(2000)
+        })
+
+}
+```
+
+```
+Globs[] {
+
+  Promise:stats().then(function(Stats:stats) {
+
+        })
+
+  Promise:copy().then(function(Stats:copied) {
+
+        })
+
+  Promise:collate().then(function(Stats:collated) {
+
+        })
+
+  Promise:delete().then(function(Stats:deleted) {
+
+        })
+
+  Watch:watch(function(Stats:changes) {
+
         })
 
 }
