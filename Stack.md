@@ -1,0 +1,7 @@
+```
+ASyncIterator:Stack[] {
+
+    constructor(first)
+
+}
+```
