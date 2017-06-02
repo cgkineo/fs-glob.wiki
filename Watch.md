@@ -1,7 +1,7 @@
 ```
 Watch {
 
-  constructor(globs, options)
+  constructor(Globs:globs, options)
 
   attach()
   change()
@@ -11,6 +11,20 @@ Watch {
   play()
   detach()
   destroy()
+
+}
+```
+### Inputs
+```
+  globs = Globs
+```
+### Options
+```
+Watch {
+
+  constructor({
+           interval(2000)
+        })
 
 }
 ```
