@@ -17,12 +17,15 @@ Globs[] {
   
   // Return the Stats object for the globs + location
   Promise:stats([options]) 
+
   // Copy the globs at location to location
   Promise:copy([options])
   Promise:copy(to, [options])
+
   // Collate the globs at location, to location, on location fragment
   Promise:collate([options]) 
   Promise:collate(on, to, [options])
+
   // Delete the globs at location
   Promise:delete([options]) 
   
