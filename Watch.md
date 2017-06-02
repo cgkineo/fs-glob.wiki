@@ -23,7 +23,10 @@ Watch {
 Watch {
 
   constructor({
-           interval(2000)
+            files(true),
+            dirs(true),
+            includeParentDirs(false),
+            interval(2000)
         })
 
 }
