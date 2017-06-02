@@ -11,7 +11,7 @@ ASyncIterator[] {
 ```
 ASyncIterator[] {
 
-each(callback, {
+  each(callback, {
     sync(false)
   })
 
