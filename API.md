@@ -20,22 +20,22 @@ Globs:fsg({
 ```
 Watches:fsg.watches
 
-Promise:fsg.play()
-Promise:fsg.pause()
-Promise:fsg.stop()
+fsg.play()
+fsg.pause()
+fsg.stop()
 
 ```
 ### Utility
 ```
-fsg.posix
-fsg.mkdir
-fsg.abs
-fsg..rel
-fsg.home
-fsg.cwd
-fsg.norm
-fsg.join
-fsg.stat
+fsg.posix(location)
+fsg.mkdir(location, relativeLocation)
+fsg.abs(location, relativeLocation)
+fsg.rel(location, relativeLocation)
+fsg.home()
+fsg.cwd()
+fsg.norm(location)
+fsg.join(location, location, ...)
+fsg.stat(location, options);
 ```
 ### Shortcuts
 ```
