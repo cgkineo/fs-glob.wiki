@@ -14,16 +14,22 @@ Globs[] {
   update() // Turn globs added to instance into RegExp objects
 
   MATCH:match(location) // Return the match value for the location
-
-  Promise:stats([options]) // Return the Stats object for the globs + location
-  Promise:copy([options]) // Copy the globs at location to location
+  
+  // Return the Stats object for the globs + location
+  Promise:stats([options]) 
+  // Copy the globs at location to location
+  Promise:copy([options])
   Promise:copy(to, [options])
-  Promise:collate([options]) // Collate the globs at location, to location, on location fragment
+  // Collate the globs at location, to location, on location fragment
+  Promise:collate([options]) 
   Promise:collate(on, to, [options])
-  Promise:delete([options]) // Delete the  globs at location
-
+  // Delete the globs at location
+  Promise:delete([options]) 
+  
+  // Watch the globs at location
   Watch:watch(callback, [options])
 
+  // Play pause and stop the watches or watch on the instance
   play([callback])
   pause([callback])
   stop([callback])
@@ -53,13 +59,14 @@ Globs[] {
   })
 
   Promise:walk({
-      cancel(false),
-      files(true),
-      dirs(true),
-      includeParentDirs(false)
+      cancel(false), // Allows walk to be cancelled
+      files(true), // Return file Stat objects
+      dirs(true), // Return directory Stat objects
+      includeParentDirs(false) // Return file parent Stat objects
   })
 
   Promise:stats({
+      cancel(false), 
       files(true),
       dirs(true),
       includeParentDirs(false)
@@ -67,20 +74,22 @@ Globs[] {
 
   Promise:copy({
       to,
+      cancel(false), 
       overwriteOlder(true),
       overwriteSame(false),
       overwriteNewer(false),
       force(false),
       files(true), 
       dirs(true),
-      sync(false),
-      syncCopy(false),
+      sync(false), // Synchronously iterate
+      syncCopy(false), // Synchronously copy
       includeParentDirs(true)
   })
 
   Promise:collate({
       on,
       to,
+      cancel(false), 
       overwriteOlder(true),
       overwriteSame(false),
       overwriteNewer(false),
