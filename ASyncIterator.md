@@ -1,5 +1,5 @@
 ```
-Stack {
+ASyncIterator[] {
 
   each(callback, options)
   reverseEach(callback, options)
@@ -8,7 +8,7 @@ Stack {
 ```
 
 ```
-Stack {
+ASyncIterator[] {
 
   each(callback, {
           sync(false)
@@ -22,12 +22,12 @@ Stack {
 ```
 
 ```
-Stack {
+ASyncIterator[] {
 
   each(function (item, next) {
           
            next({
-               remove:true
+               remove(false) // set to true to remove item from list
            });
        
        })
@@ -35,7 +35,7 @@ Stack {
   reverseEach(function (item, next) {
           
            next({
-               remove:true
+               remove(false) // set to true to remove item from list
            });
        
        })
