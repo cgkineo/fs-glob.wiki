@@ -3,12 +3,15 @@ This class is only ever a singleton which is accessed via the root API.
 ```
 ASyncIterator:Watches[] {
 
-  register(globs, options)
+  Watch:register(Globs:globs, options) // Create and start Watch object
 
-  play(globsOrWatch)
-  pause(globsOrWatch)
+  pause(Globs:globs) // Pause Watch on instance
+  pause(Watch:watch) // Pause Watch instance
+  play(Globs:globs) // Restart Watch on instance
+  play(Watch:watch) // Restart Watch instance
 
-  unregister(globsOrWatch)
+  unregister(Globs:globs) // Unregister Watch on instance
+  unregister(Watch:watch) // Unregister Watch instance
 
 }
 ```
