@@ -6,21 +6,21 @@ var fsg = require("fs-glob")
 ```
 Globs:fsg(globs, [location], [pwd])
 Globs:fsg({
-   globs: [
+   globs: [ // Minimatch globs
       "**",
       "*.json"
    ],
-   location: "./",
-   pwd: undefined
+   location: "./", // Relative location of globs
+   pwd: undefined // Absolute working directory, assumed process.cwd
 })
 ```
 ### Watches Singleton
 ```
-Watches:fsg.watches
+Watches:fsg.watches // An array of all current Watch objects
 
-fsg.play()
-fsg.pause()
-fsg.stop()
+fsg.pause() // Pause all Watch objects
+fsg.play() // Restart all Watch objects
+fsg.stop() // Unregister and destroy all Watch objects
 
 ```
 ### Utility
@@ -37,9 +37,9 @@ fsg.stat(location, options) // Fetch, cache, update(options) Stat object for loc
 ```
 ### Shortcuts
 ```
-Promise:fsg.stats(options) // Globs(options).stats(options)
-Promise:fsg.collate(options) // Globs(options).collate(options)
-Promise:fsg.copy(options) // Globs(options).copy(options)
-Promise:fsg.delete(options) // Globs(options).delete(options)
-Promise:fsg.watch(options, callback) // Globs(options).watch(callback, options)
+Promise:fsg.stats(options) // fsg(options).stats(options)
+Promise:fsg.collate(options) // fsg(options).collate(options)
+Promise:fsg.copy(options) // fsg(options).copy(options)
+Promise:fsg.delete(options) // fsg(options).delete(options)
+Promise:fsg.watch(options, callback) // fsg(options).watch(callback, options)
 
