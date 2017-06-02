@@ -1,13 +1,30 @@
 ```
 Stat {
 
-  constructor(location)
+  constructor([location]) // Create and update if location not undefined
 
-  update([options])
+  update([options]) // Fetch or update the file system properties of location
+  getChildren([options]) // Fetch or update the children of location
 
-  getChildren([options])
+  clone([cloneHash]) // Clone object, lookup and add to hash if available
 
-  clone([cloneHash])
+}
+```
+### Options
+```
+Stat {
+
+  update({
+      force(undefined),
+      timestamp(undefined),
+      age(undefined)
+  })
+
+  getChildren({
+      force(undefined),
+      timestamp(undefined),
+      age(undefined)
+  })
 
 }
 ```
