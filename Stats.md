@@ -32,7 +32,6 @@ ASyncIterator:Stats[] {
 ```
 ASyncIterator:Stats[] {
 
-
   update({
             force(undefined),
             timestamp(undefined),
