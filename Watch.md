@@ -1,3 +1,4 @@
+This class integrates the ``Globs`` and ``Watches`` classes. It manages the file system attachments for the associated ``Globs`` object.
 ```
 Watch {
 
