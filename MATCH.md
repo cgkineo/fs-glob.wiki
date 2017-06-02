@@ -1,3 +1,4 @@
+Values returned from ```Globs.match``` function.
 ```
 MATCH {
   
