@@ -33,34 +33,34 @@ ASyncIterator:Stats[] {
 ASyncIterator:Stats[] {
 
   update({
-            force(undefined),
-            timestamp(undefined),
-            age(undefined)
-        })
+      force(undefined),
+      timestamp(undefined),
+      age(undefined)
+  })
 
   Promise:copy({
-            overwriteOlder(true),
-            overwriteSame(false),
-            overwriteNewer(false),
-            force(false),
-            files(true), 
-            dirs(true),
-            sync(false),
-            syncCopy(false),
-            includeParentDirs(true)
-        })
+      overwriteOlder(true),
+      overwriteSame(false),
+      overwriteNewer(false),
+      force(false),
+      files(true), 
+      dirs(true),
+      sync(false),
+      syncCopy(false),
+      includeParentDirs(true)
+  })
 
   Promise:collate({
-            overwriteOlder(true),
-            overwriteSame(false),
-            overwriteNewer(false),
-            force(false),
-            files(true),
-            dirs(true),
-            sync(false),
-            syncCopy(false),
-            includeParentDirs(true)
-        })
+      overwriteOlder(true),
+      overwriteSame(false),
+      overwriteNewer(false),
+      force(false),
+      files(true),
+      dirs(true),
+      sync(false),
+      syncCopy(false),
+      includeParentDirs(true)
+  })
 
 }
 ```
