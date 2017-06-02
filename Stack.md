@@ -27,8 +27,7 @@ Stack {
   each(function (item, next) {
           
            next({
-               remove:true,
-               stop:true
+               remove:true
            });
        
        })
@@ -36,8 +35,7 @@ Stack {
   reverseEach(function (item, next) {
           
            next({
-               remove:true,
-               stop:true
+               remove:true
            });
        
        })
