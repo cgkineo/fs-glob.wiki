@@ -1,15 +1,4 @@
 ```
-  globs = [ "**", ".*", "*/*.json" ]
-  globs = "**"
-
-  location = "./"
-  pwd = "/home/user/project/"
-
-  to = "./"
-  on = "/collateOnFragment/"
-
-```
-```
 Globs[] {
 
   constructor( options )
@@ -42,7 +31,19 @@ Globs[] {
 
 }
 ```
+### Inputs
+```
+  globs = [ "**", ".*", "*/*.json" ]
+  globs = "**"
 
+  location = "./"
+  pwd = "/home/user/project/"
+
+  to = "./"
+  on = "/collateOnFragment/"
+
+```
+### Options
 ```
 Globs[] {
 
@@ -100,7 +101,7 @@ Globs[] {
 
 }
 ```
-
+### Promises
 ```
 Globs[] {
 
