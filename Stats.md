@@ -1,19 +1,25 @@
+A collection of ``Stat`` objects created by ``Globs.stats`` and related functions.
 ```
 ASyncIterator:Stats[] {
 
   constructor(Globs:globs, options)
 
-  Array[Value]:pluck(attr)
-  ASyncIterator:Stats[]:filter(at, by)
-  ASyncIterator:Stats[]:filter(by)
+  Array[Value]:pluck(attr) // Create an array of values
+  ASyncIterator:Stats[]:filter(at, by) // Create a Stats of filtered
+  ASyncIterator:Stats[]:filter(by) // Create a Stats of filtered
 
-  clone()
-  update([options])
+  clone() // Clone items and their children
+  update([options]) // Update items and their children
 
+  // Copy items to location
   Promise:copy(to, [options])
   Promise:copy([options])
+
+  // Collate items to location on location fragment
   Promise:collate(on, to, [options])
   Promise:collate([options])
+
+  // Delete items
   Promise:delete()
 
 }
