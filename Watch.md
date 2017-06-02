@@ -28,11 +28,11 @@ Watch {
 Watch {
 
   constructor({
-            files(true), // Include files in output
-            dirs(true), // Include directories in output
-            includeParentDirs(false), // Always output parent directory for matches
-            interval(2000) // The time to wait after the last file change before triggering a change callback
-        })
+      files(true), // Include files in output
+      dirs(true), // Include directories in output
+      includeParentDirs(false), // Always output parent directory for matches
+      interval(2000) // The time to wait after the last file change before triggering a change callback
+  })
 
 }
 ```
