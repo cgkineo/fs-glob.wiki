@@ -33,7 +33,7 @@ fsg.home() // Get user's home location
 fsg.cwd() // Get current working directory
 fsg.norm(location) // Perform fsg.posix and path.posix.normalize on location
 fsg.join(location, location, ...) // Short for path.posix.join
-fsg.stat(location, options) // Fetch and cache Stat object for location, if exists perform Stat.update(options)
+fsg.stat(location, options) // Fetch, cache, update(options) Stat object for location
 ```
 ### Shortcuts
 ```
