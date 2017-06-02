@@ -28,3 +28,40 @@ ASyncIterator:Stats[] {
   by = "attributeName" || function(item, index) { return true; } || { "attrName": value }
 
 ```
+### Options
+```
+ASyncIterator:Stats[] {
+
+
+  update({
+            force(undefined),
+            timestamp(undefined),
+            age(undefined)
+        })
+
+  Promise:copy({
+            overwriteOlder(true),
+            overwriteSame(false),
+            overwriteNewer(false),
+            force(false),
+            files(true), 
+            dirs(true),
+            sync(false),
+            syncCopy(false),
+            includeParentDirs(true)
+        })
+
+  Promise:collate({
+            overwriteOlder(true),
+            overwriteSame(false),
+            overwriteNewer(false),
+            force(false),
+            files(true),
+            dirs(true),
+            sync(false),
+            syncCopy(false),
+            includeParentDirs(true)
+        })
+
+}
+```
