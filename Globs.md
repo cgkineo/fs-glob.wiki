@@ -6,22 +6,21 @@ Globs[] {
   constructor( options )
   constructor( globs, [location], [pwd] )
 
-  Stat:stat
-  location
+  Stat:stat // A Stat object created from the location & pwd values
+  location // The absolute location from the location & pwd values
 
-  add(globs)
-  remove(globs)
-  update()
+  add(globs) // Add globs to instance and update
+  remove(globs) // Remove globs from instance and update
+  update() // Turn globs added to instance into RegExp objects
 
-  MATCH:match(location)
+  MATCH:match(location) // Return the match value for the location
 
-  Promise:walk([options], [callback])
-  Promise:stats([options])
-  Promise:copy([options])
+  Promise:stats([options]) // Return the Stats object for the globs + location
+  Promise:copy([options]) // Copy the globs at location to location
   Promise:copy(to, [options])
-  Promise:collate([options])
+  Promise:collate([options]) // Collate the globs at location, to location, on location fragment
   Promise:collate(on, to, [options])
-  Promise:delete([options])
+  Promise:delete([options]) // Delete the  globs at location
 
   Watch:watch(callback, [options])
 
