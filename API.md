@@ -42,4 +42,10 @@ Promise:fsg.collate(options) // fsg(options).collate(options)
 Promise:fsg.copy(options) // fsg(options).copy(options)
 Promise:fsg.delete(options) // fsg(options).delete(options)
 Promise:fsg.watch(options, callback) // fsg(options).watch(callback, options)
-
+```
+### ENUMS
+```
+fsg.NEGATE = 0
+fsg.DESCEND = 1
+fsg.MATCH = 2
+```
