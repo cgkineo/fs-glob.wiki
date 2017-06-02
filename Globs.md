@@ -1,5 +1,5 @@
 This class is a collection of [minimatch](https://github.com/isaacs/minimatch) globs. When ``update``, ``add`` or ``remove`` is called, the instance will turn the currently stored minimatch globs into a series of [RegExp](https://developer.mozilla.org/en/docs/Web/JavaScript/Guide/Regular_Expressions) objects to be used by the ``match`` function to test locations.
-You can use the ``Globs`` instance to return, copy, collate, delete or watch the files and folders represented by the minimatch globs and location stored on the instance.
+You can use the ``Globs`` instance to return (stats), copy, collate, delete or watch the files and folders represented by the minimatch globs and location stored on the instance.
 ```
 Globs[] {
 
