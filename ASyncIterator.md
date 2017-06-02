@@ -6,7 +6,7 @@ ASyncIterator[] {
 
 }
 ```
-
+### Options
 ```
 ASyncIterator[] {
 
@@ -20,7 +20,7 @@ ASyncIterator[] {
 
 }
 ```
-
+### Example
 ```
 ASyncIterator[] {
 
