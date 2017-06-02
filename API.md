@@ -1,5 +1,3 @@
-Welcome to the fs-glob wiki!
-
 ### Import API
 ```
 var fsg = require("fs-glob")
