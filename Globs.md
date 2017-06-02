@@ -46,63 +46,63 @@ Globs[] {
 Globs[] {
 
   constructor({
-            globs,
-            location("./"),
-            pwd(process.cwd)
-        })
+      globs,
+      location("./"),
+      pwd(process.cwd)
+  })
 
   Promise:walk({
-            cancel(false),
-            files(true),
-            dirs(true),
-            includeParentDirs(false)
-        })
+      cancel(false),
+      files(true),
+      dirs(true),
+      includeParentDirs(false)
+  })
 
   Promise:stats({
-            files(true),
-            dirs(true),
-            includeParentDirs(false)
-        })
+      files(true),
+      dirs(true),
+      includeParentDirs(false)
+  })
 
   Promise:copy({
-            to,
-            overwriteOlder(true),
-            overwriteSame(false),
-            overwriteNewer(false),
-            force(false),
-            files(true), 
-            dirs(true),
-            sync(false),
-            syncCopy(false),
-            includeParentDirs(true)
-        })
+      to,
+      overwriteOlder(true),
+      overwriteSame(false),
+      overwriteNewer(false),
+      force(false),
+      files(true), 
+      dirs(true),
+      sync(false),
+      syncCopy(false),
+      includeParentDirs(true)
+  })
 
   Promise:collate({
-            on,
-            to,
-            overwriteOlder(true),
-            overwriteSame(false),
-            overwriteNewer(false),
-            force(false),
-            files(true), 
-            dirs(true),
-            sync(false),
-            syncCopy(false),
-            includeParentDirs(true)
-        })
+      on,
+      to,
+      overwriteOlder(true),
+      overwriteSame(false),
+      overwriteNewer(false),
+      force(false),
+      files(true), 
+      dirs(true),
+      sync(false),
+      syncCopy(false),
+      includeParentDirs(true)
+  })
 
   Promise:delete({
-            files(true),
-            dirs(true),
-            includeParentDirs(false)
-        })
+      files(true),
+      dirs(true),
+      includeParentDirs(false)
+  })
 
   Watch:watch(callback, {
-            files(true),
-            dirs(true),
-            includeParentDirs(false),
-            interval(2000)
-        })
+      files(true),
+      dirs(true),
+      includeParentDirs(false),
+      interval(2000)
+  })
 
 }
 ```
@@ -112,27 +112,27 @@ Globs[] {
 
   Promise:walk().then(function(Stats:walked) {
 
-        })
+  })
 
   Promise:stats().then(function(Stats:stats) {
 
-        })
+  })
 
   Promise:copy().then(function(Stats:copied) {
 
-        })
+  })
 
   Promise:collate().then(function(Stats:collated) {
 
-        })
+  })
 
   Promise:delete().then(function(Stats:deleted) {
 
-        })
+  })
 
   Watch:watch(function(Stats:changes) {
 
-        })
+  })
 
 }
 ```
