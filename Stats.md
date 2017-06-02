@@ -39,6 +39,7 @@ ASyncIterator:Stats[] {
   })
 
   Promise:copy({
+      on,
       overwriteOlder(true),
       overwriteSame(false),
       overwriteNewer(false),
@@ -51,6 +52,8 @@ ASyncIterator:Stats[] {
   })
 
   Promise:collate({
+      on,
+      to,
       overwriteOlder(true),
       overwriteSame(false),
       overwriteNewer(false),
