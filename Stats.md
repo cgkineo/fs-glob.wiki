@@ -3,7 +3,7 @@ ASyncIterator:Stats[] {
 
   constructor(globs, options)
 
-  pluck(name)
+  pluck(on)
   filter(on, by)
 
   clone()
