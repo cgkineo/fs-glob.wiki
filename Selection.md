@@ -14,7 +14,7 @@ Globs {
   remove(globs)
   update()
 
-  MATCH_TYPE:match(location)
+  MATCH:match(location)
 
   Promise:stats(options)
   Promise:copy(to, options)
