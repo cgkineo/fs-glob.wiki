@@ -1,10 +1,11 @@
 ```
 ASyncIterator:Stats[] {
 
-  constructor(globs, options)
+  constructor(Globs:globs, options)
 
-  pluck(on)
-  filter(on, by)
+  Array[Value]:pluck(attr)
+  ASyncIterator:Stats[]:filter(at, by)
+  ASyncIterator:Stats[]:filter(by)
 
   clone()
   update([options])
@@ -17,4 +18,13 @@ ASyncIterator:Stats[] {
 
 }
 ```
+### Inputs
+```
+  globs = Globs
 
+  attr = "attributeName" || function(item, index) { return value; }
+
+  at = "attributeName"
+  by = "attributeName" || function(item, index) { return true; } || { "attrName": value }
+
+```
