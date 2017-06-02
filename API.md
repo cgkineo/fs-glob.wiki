@@ -2,7 +2,7 @@
 ```
 var fsg = require("fs-glob")
 ```
-### Glob Collections
+### Globs Collections
 ```
 Globs:fsg(globs, [location], [pwd])
 Globs:fsg({
