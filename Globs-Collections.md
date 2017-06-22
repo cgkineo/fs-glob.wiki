@@ -3,34 +3,34 @@ You can use the ``Globs`` instance to return (``stats``), ``copy``, ``collate``,
 ```
 Globs[] {
 
-  constructor( options )
-  constructor( globs, [location], [pwd] )
+  constructor( options ),
+  constructor( globs, [location], [pwd] ),
 
-  Stat:stat // A Stat object created from the location & pwd values
-  location // The absolute location from the location & pwd values
+  stat, // A Stat object created from the location & pwd values
+  location, // The absolute location from the location & pwd values
 
-  add(globs) // Add globs to instance and update
-  remove(globs) // Remove globs from instance and update
-  update() // Turn globs added to instance into RegExp objects
+  add(globs), // Add globs to instance and update
+  remove(globs), // Remove globs from instance and update
+  update(), // Turn globs added to instance into RegExp objects
 
-  MATCH:match(location) // Return the match value for the location
+  match(location), // Return the MATCH value for the location
   
   // Return the Stats object for the globs + location
-  Promise:stats([options]) 
+  stats([options]), // returns Promise  
 
   // Copy the globs at location to location
-  Promise:copy([options])
-  Promise:copy(to, [options])
+  copy([options]), // returns Promise  
+  copy(to, [options]), // returns Promise  
 
   // Collate the globs at location, to location, on location fragment
-  Promise:collate([options]) 
-  Promise:collate(on, to, [options])
+  collate([options]), // returns Promise  
+  collate(on, to, [options]), // returns Promise  
 
   // Delete the globs at location
-  Promise:delete([options]) 
+  delete([options]), // returns Promise   
   
   // Watch the globs at location
-  Watch:watch(callback, [options])
+  watch(callback, [options]), // returns a Watch object  
 
   // Play pause and stop the watches or watch on the instance
   play([callback])
@@ -59,23 +59,23 @@ Globs[] {
       globs: ['**'],
       location: "./",
       pwd: process.cwd
-  })
+  }),
 
-  Promise:walk({
+  walk({
       cancel: false, // Allows walk to be cancelled
       files: true, // Return file Stat objects
       dirs: true, // Return directory Stat objects
       includeParentDirs: false // Return file parent Stat objects
-  })
+  }), // returns Promise  
 
-  Promise:stats({
+  stats({
       cancel: false, 
       files: true,
       dirs: true,
       includeParentDirs: false
-  })
+  }), // returns Promise  
 
-  Promise:copy({
+  copy({
       to,
       cancel: false, 
       overwriteOlder: true,
@@ -87,9 +87,9 @@ Globs[] {
       sync: false, // Synchronously iterate
       syncCopy: false, // Synchronously copy
       includeParentDirs: true
-  })
+  }), // returns Promise  
 
-  Promise:collate({
+  collate({
       on,
       to,
       cancel: false, 
@@ -102,20 +102,20 @@ Globs[] {
       sync: false,
       syncCopy: false,
       includeParentDirs: true
-  })
+  }), // returns Promise  
 
   Promise:delete({
       files: true,
       dirs: true,
       includeParentDirs: false
-  })
+  }), // returns Promise  
 
-  Watch:watch(callback, {
+  watch(callback, {
       files: true,
       dirs: true,
       includeParentDirs: false,
       interval: 2000
-  })
+  }) // returns a Watch object  
 
 }
 ```
@@ -123,27 +123,27 @@ Globs[] {
 ```
 Globs[] {
 
-  Promise:walk().then(function(Stats:walked) {
+  walk().then(function(Stats:walked) {
 
-  })
+  }),
 
-  Promise:stats().then(function(Stats:stats) {
+  stats().then(function(Stats:stats) {
 
-  })
+  }),
 
-  Promise:copy().then(function(Stats:copied) {
+  copy().then(function(Stats:copied) {
 
-  })
+  }),
 
-  Promise:collate().then(function(Stats:collated) {
+  collate().then(function(Stats:collated) {
 
-  })
+  }),
 
-  Promise:delete().then(function(Stats:deleted) {
+  delete().then(function(Stats:deleted) {
 
-  })
+  }),
 
-  Watch:watch(function(Stats:changes) {
+  watch(function(Stats:changes) {
 
   })
 
