@@ -11,6 +11,10 @@ Stats[] { // Extends ASyncIterator
   clone(), // Clone items and their children
   update([options]), // Update items and their children
 
+  // Move items to location
+  move(to, [options]), // returns Promise
+  move([options]), // returns Promise
+
   // Copy items to location
   copy(to, [options]), // returns Promise
   copy([options]), // returns Promise
@@ -44,8 +48,21 @@ Stats[] { // Extends ASyncIterator
       age: undefined  // milliseconds from now
   }), 
 
+  move({
+      to,
+      overwriteOlder: true,
+      overwriteSame: false,
+      overwriteNewer: false,
+      force: false,
+      files: true, 
+      dirs: true,
+      sync: false,
+      syncCopy: false,
+      includeParentDirs: true
+  }), // returns Promise
+
   copy({
-      on,
+      to,
       overwriteOlder: true,
       overwriteSame: false,
       overwriteNewer: false,
