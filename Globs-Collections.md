@@ -18,6 +18,10 @@ Globs[] {
   // Return the Stats object for the globs + location
   stats([options]), // returns Promise  
 
+  // Move the globs at location to location
+  move([options]), // returns Promise  
+  move(to, [options]), // returns Promise  
+
   // Copy the globs at location to location
   copy([options]), // returns Promise  
   copy(to, [options]), // returns Promise  
@@ -75,6 +79,20 @@ Globs[] {
       includeParentDirs: false
   }), // returns Promise  
 
+  move({
+      to,
+      cancel: false, 
+      overwriteOlder: true,
+      overwriteSame: false,
+      overwriteNewer: false,
+      force: false,
+      files: true, 
+      dirs: true,
+      sync: false, // Synchronously iterate
+      syncCopy: false, // Synchronously copy
+      includeParentDirs: true
+  }), // returns Promise  
+
   copy({
       to,
       cancel: false, 
@@ -104,7 +122,7 @@ Globs[] {
       includeParentDirs: true
   }), // returns Promise  
 
-  Promise:delete({
+  delete({
       files: true,
       dirs: true,
       includeParentDirs: false
@@ -128,6 +146,10 @@ Globs[] {
   }),
 
   stats().then(function(Stats:stats) {
+
+  }),
+
+  move().then(function(Stats:copied) {
 
   }),
 
