@@ -2,21 +2,21 @@ This class represents a file system location.
 ```
 Stat {
 
-  constructor([location]) // Create and update if location not undefined
+  constructor([location]), // Create and update if location not undefined
 
-  update([options]) // Fetch or update the file system properties of location
+  update([options]), // Fetch or update the file system properties of location
 
-  Timestamp:birthtime(null)
-  Timestamp:ctime(null)
-  Timestamp:mtime(null)
-  Integer:size(null)
-  Boolean:isDir(false)
-  Boolean:isFile(false)
-  Boolean:exists(false)
+  birthtime, // default: null, utc timestamp
+  ctime, // default: null, utc timestamp
+  mtime, // default: null, utc timestamp
+  Integer:size, // default: null, integer
+  isDir, // default: false, boolean
+  isFile, // default: false, boolean
+  exists, // default: false, boolean
 
-  getChildren([options]) // Fetch or update the children of location
+  getChildren([options]), // Fetch or update the children of location
 
-  Array[Stat]:children(null)
+  Array[Stat]:children, // default: null
 
   clone([cloneHash]) // Clone object, lookup and add to hash if available
 
@@ -27,15 +27,15 @@ Stat {
 Stat {
 
   update({
-      force(undefined),
-      timestamp(undefined),
-      age(undefined)
+      force: undefined,
+      timestamp: undefined,
+      age: undefined
   })
 
   getChildren({
-      force(undefined),
-      timestamp(undefined),
-      age(undefined)
+      force: undefined,
+      timestamp: undefined,
+      age: undefined
   })
 
 }
