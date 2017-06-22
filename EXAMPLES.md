@@ -21,6 +21,15 @@ gcol.stats().then(function(stats) {
     console.log(stats);
 });
 
+// or
+
+fsg.stats({
+    globs: "**",
+    location: "./src"
+}).then(function(stats) {
+    console.log(stats);
+});
+
 ```
 
 ### Watch a src folder
