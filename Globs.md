@@ -62,59 +62,59 @@ Globs[] {
   })
 
   Promise:walk({
-      cancel(false), // Allows walk to be cancelled
-      files(true), // Return file Stat objects
-      dirs(true), // Return directory Stat objects
-      includeParentDirs(false) // Return file parent Stat objects
+      cancel: false, // Allows walk to be cancelled
+      files: true, // Return file Stat objects
+      dirs: true, // Return directory Stat objects
+      includeParentDirs: false // Return file parent Stat objects
   })
 
   Promise:stats({
-      cancel(false), 
-      files(true),
-      dirs(true),
-      includeParentDirs(false)
+      cancel: false, 
+      files: true,
+      dirs: true,
+      includeParentDirs: false
   })
 
   Promise:copy({
       to,
-      cancel(false), 
-      overwriteOlder(true),
-      overwriteSame(false),
-      overwriteNewer(false),
-      force(false),
-      files(true), 
-      dirs(true),
-      sync(false), // Synchronously iterate
-      syncCopy(false), // Synchronously copy
-      includeParentDirs(true)
+      cancel: false, 
+      overwriteOlder: true,
+      overwriteSame: false,
+      overwriteNewer: false,
+      force: false,
+      files: true, 
+      dirs: true,
+      sync: false, // Synchronously iterate
+      syncCopy: false, // Synchronously copy
+      includeParentDirs: true
   })
 
   Promise:collate({
       on,
       to,
-      cancel(false), 
-      overwriteOlder(true),
-      overwriteSame(false),
-      overwriteNewer(false),
-      force(false),
-      files(true), 
-      dirs(true),
-      sync(false),
-      syncCopy(false),
-      includeParentDirs(true)
+      cancel: false, 
+      overwriteOlder: true,
+      overwriteSame: false,
+      overwriteNewer: false,
+      force: false,
+      files: true, 
+      dirs: true,
+      sync: false,
+      syncCopy: false,
+      includeParentDirs: true
   })
 
   Promise:delete({
-      files(true),
-      dirs(true),
-      includeParentDirs(false)
+      files: true,
+      dirs: true,
+      includeParentDirs: false
   })
 
   Watch:watch(callback, {
-      files(true),
-      dirs(true),
-      includeParentDirs(false),
-      interval(2000)
+      files: true,
+      dirs: true,
+      includeParentDirs: false,
+      interval: 2000
   })
 
 }
