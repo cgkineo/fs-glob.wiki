@@ -39,6 +39,7 @@ fsg.stat(location, options) // Fetch, cache, update(options) Stat object for loc
 ```
 Promise:fsg.stats(options) // fsg(options).stats(options)
 Promise:fsg.collate(options) // fsg(options).collate(options)
+Promise:fsg.move(options) // fsg(options).move(options)
 Promise:fsg.copy(options) // fsg(options).copy(options)
 Promise:fsg.delete(options) // fsg(options).delete(options)
 Promise:fsg.watch(options, callback) // fsg(options).watch(callback, options)
