@@ -36,10 +36,12 @@ fsg.stats({
 ```javascript
 var fsg = require("fs-glob");
 
-fsg({
+var gcol = fsg({
     globs: "**",
     location: "./src"
-}).watch(function(changes) {
+});
+
+gcol.watch(function(changes) {
     console.log(changes);
 });
 
@@ -57,10 +59,12 @@ fsg.watch({
 ```javascript
 var fsg = require("fs-glob");
 
-fsg({
+var gcol = fsg({
     globs: "**",
     location: "./src"
-}).move("./new_place").then(function(moved) {
+});
+
+gcol.move("./new_place").then(function(moved) {
     console.log(moved);
 });
 
