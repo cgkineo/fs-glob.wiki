@@ -1,0 +1,23 @@
+### Watch a src folder
+```javascript
+var fsg = require("fs-glob");
+
+fsg.watch({
+    globs: "**",
+    location: "./src"
+}, function(changes) {
+    console.log(changes);
+});
+```
+
+### Move a folder
+```javascript
+var fsg = require("fs-glob");
+
+fsg({
+    globs: "**",
+    location: "./src"
+}).move("./new_place").then(function(moved) {
+    console.log(moved);
+});
+```
