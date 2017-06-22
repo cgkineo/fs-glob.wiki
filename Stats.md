@@ -2,25 +2,25 @@ A collection of ``Stat`` objects created by ``Globs.stats`` and related function
 ```
 ASyncIterator:Stats[] {
 
-  constructor(Globs:globs, options)
+  constructor(Globs:globs, options),
 
-  Array[Value]:pluck(attr) // Create an array of values
-  ASyncIterator:Stats[]:filter(at, by) // Create a Stats of filtered
-  ASyncIterator:Stats[]:filter(by) // Create a Stats of filtered
+  pluck(attr), // Create an array of values, returns Array[Value]
+  filter(at, by), // Create a Stats of filtered, returns ASyncIterator:Stats[]
+  filter(by), // Create a Stats of filtered, returns ASyncIterator:Stats[]
 
-  clone() // Clone items and their children
-  update([options]) // Update items and their children
+  clone(), // Clone items and their children
+  update([options]), // Update items and their children
 
   // Copy items to location
-  Promise:copy(to, [options])
-  Promise:copy([options])
+  copy(to, [options]), // returns Promise
+  copy([options]), // returns Promise
 
   // Collate items to location on location fragment
-  Promise:collate(on, to, [options])
-  Promise:collate([options])
+  collate(on, to, [options]), // returns Promise
+  collate([options]), // returns Promise
 
   // Delete items
-  Promise:delete()
+  delete() // returns Promise
 
 }
 ```
