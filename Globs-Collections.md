@@ -33,8 +33,8 @@ Globs[] {
   watch(callback, [options]), // returns a Watch object  
 
   // Play pause and stop the watches or watch on the instance
-  play([callback])
-  pause([callback])
+  play([callback]),
+  pause([callback]),
   stop([callback])
 
 }
