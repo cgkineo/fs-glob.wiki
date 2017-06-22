@@ -2,6 +2,15 @@
 ```javascript
 var fsg = require("fs-glob");
 
+fsg({
+    globs: "**",
+    location: "./src"
+}).watch(function(changes) {
+    console.log(changes);
+});
+
+// or
+
 fsg.watch({
     globs: "**",
     location: "./src"
