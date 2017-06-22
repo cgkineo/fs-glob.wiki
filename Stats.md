@@ -1,6 +1,6 @@
 A collection of ``Stat`` objects created by ``Globs.stats`` and related functions.
 ```
-ASyncIterator:Stats[] {
+Stats[] { // Extends ASyncIterator
 
   constructor(Globs:globs, options),
 
@@ -36,7 +36,7 @@ ASyncIterator:Stats[] {
 ```
 ### Options
 ```
-ASyncIterator:Stats[] {
+Stats[] { // Extends ASyncIterator
 
   update({
       force: undefined, // update all
