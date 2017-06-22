@@ -60,15 +60,15 @@ ASyncIterator:Stats[] {
   collate({
       on,
       to,
-      overwriteOlder(true),
-      overwriteSame(false),
-      overwriteNewer(false),
-      force(false),
-      files(true),
-      dirs(true),
-      sync(false),
-      syncCopy(false),
-      includeParentDirs(true)
+      overwriteOlder: true,
+      overwriteSame: false,
+      overwriteNewer: false,
+      force: false,
+      files: true,
+      dirs: true,
+      sync: false,
+      syncCopy: false,
+      includeParentDirs: true
   }) // returns Promise
 
 }
