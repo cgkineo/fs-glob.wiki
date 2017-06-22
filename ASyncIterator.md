@@ -2,7 +2,7 @@ This class is the foundation of the Stats and Watches classes, it is also used i
 ```
 ASyncIterator[] {
 
-  each(callback, options)
+  each(callback, options),
   reverseEach(callback, options)
 
 }
@@ -13,7 +13,7 @@ ASyncIterator[] {
 
   each(callback, {
     sync: false
-  })
+  }),
 
   reverseEach(callback, {
     sync: false
@@ -31,7 +31,7 @@ ASyncIterator[] {
          remove: false // set to true to remove item from list
      });
 
-  })
+  }),
 
   reverseEach(function (item, next) {
     
