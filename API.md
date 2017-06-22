@@ -37,12 +37,12 @@ fsg.stat(location, options) // Fetch, cache, update(options) Stat object for loc
 ```
 ### Shortcuts
 ```
-Promise:fsg.stats(options) // fsg(options).stats(options)
-Promise:fsg.collate(options) // fsg(options).collate(options)
-Promise:fsg.move(options) // fsg(options).move(options)
-Promise:fsg.copy(options) // fsg(options).copy(options)
-Promise:fsg.delete(options) // fsg(options).delete(options)
-Promise:fsg.watch(options, callback) // fsg(options).watch(callback, options)
+fsg.stats(options) // fsg(options).stats(options), returns Promise  
+fsg.collate(options) // fsg(options).collate(options), returns Promise  
+fsg.move(options) // fsg(options).move(options), returns Promise  
+fsg.copy(options) // fsg(options).copy(options), returns Promise  
+fsg.delete(options) // fsg(options).delete(options), returns Promise  
+fsg.watch(options, callback) // fsg(options).watch(callback, options), returns Promise  
 ```
 ### ENUMS
 ```
