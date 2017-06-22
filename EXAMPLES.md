@@ -20,4 +20,14 @@ fsg({
 }).move("./new_place").then(function(moved) {
     console.log(moved);
 });
+
+// or
+
+fsg.move({
+    to: "./new_place",
+    globs: "**",
+    location: "./src"
+}).then(function(moved) {
+    console.log(moved);
+});
 ```
