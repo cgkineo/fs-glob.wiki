@@ -1,3 +1,28 @@
+### Make a globs collection
+```javascript
+var fsg = require("fs-glob");
+
+var gcol = fsg({
+    globs: "**",
+    location: "./src"
+});
+```
+
+### Get file stats at location
+```javascript
+var fsg = require("fs-glob");
+
+var gcol = fsg({
+    globs: "**",
+    location: "./src"
+});
+
+gcol.stats().then(function(stats) {
+    console.log(stats);
+});
+
+```
+
 ### Watch a src folder
 ```javascript
 var fsg = require("fs-glob");
