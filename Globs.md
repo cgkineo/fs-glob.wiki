@@ -56,9 +56,9 @@ Globs[] {
 Globs[] {
 
   constructor({
-      globs,
-      location("./"),
-      pwd(process.cwd)
+      globs: ['**'],
+      location: "./",
+      pwd: process.cwd
   })
 
   Promise:walk({
