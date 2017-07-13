@@ -27,13 +27,13 @@ Stat {
 Stat {
 
   update({
-      force: undefined,
+      update: undefined,
       timestamp: undefined,
       age: undefined
   })
 
   getChildren({
-      force: undefined,
+      update: undefined,
       timestamp: undefined,
       age: undefined
   })
