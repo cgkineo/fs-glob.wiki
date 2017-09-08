@@ -4,15 +4,15 @@ var fsg = require("fs-glob")
 ```
 ### Globs Collections
 ```
-Globs:fsg(globs, [location], [pwd])
-Globs:fsg({
+fsg(globs, [location], [pwd]) // returns a GlobsCollection
+fsg({
    globs: [ // Minimatch globs
       "**",
       "*.json"
    ],
    location: "./", // Relative location of globs
    pwd: undefined // Absolute working directory, assumed process.cwd
-})
+}) // returns a GlobsCollection
 ```
 ### Watches Singleton
 ```
